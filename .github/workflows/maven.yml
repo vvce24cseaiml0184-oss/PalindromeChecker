@@ -27,3 +27,6 @@ jobs:
 
       - name: Build Docker Image
         run: docker build -t palindrome-checker .
+
+      - name: Test Docker Container
+        run: echo "MADAM" | docker run --rm -i palindrome-checker
